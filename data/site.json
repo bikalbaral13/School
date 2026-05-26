@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "schoolName": "Shree Sharada Mandir Secondary School",
+    "schoolNameNepali": "श्री शारदा मन्दिर माध्यमिक विद्यालय",
+    "tagline": "Knowledge · Discipline · Excellence",
+    "logo": "/assets/logo.svg",
+    "favicon": "/favicon.svg",
+    "description": "Shree Sharada Mandir Secondary School is a community (public) co-educational school located in Tikaja, Aandhikhola-6, Syangja, Gandaki Province, Nepal — providing education from Early Childhood Development (ECD) through Grade 10.",
+    "location": "Tikaja, Aandhikhola-6, Syangja, Gandaki Province, Nepal",
+    "primaryColor": "#0b1d3a",
+    "accentColor": "#c9a14a",
+    "verified": {
+      "type": "Public / Community",
+      "coed": true,
+      "dayScholar": true,
+      "gradesOffered": "ECD – Grade 10",
+      "eroScore": "75.14",
+      "studentCount": "80 (IEMIS 2081 BS)",
+      "source": "https://edusanjal.com/school/shree-sharada-mandir-secondary-school-aandhikhola/"
+    }
+  },
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Academics", "href": "#academics" },
+    { "label": "Faculty", "href": "#faculty" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "News", "href": "#news" },
+    { "label": "Admissions", "href": "#admissions" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "headline": "Shree Sharada Mandir Secondary School",
+    "subheadline": "श्री शारदा मन्दिर मा.वि., टिकाजा, आँधीखोला-६, स्याङ्जा — A community school nurturing students from ECD to SEE.",
+    "backgroundVideo": "/assets/videos/campus.mp4",
+    "backgroundImage": "/assets/images/hero.jpg",
+    "primaryCta": { "label": "Admission Enquiry", "href": "#admissions" },
+    "secondaryCta": { "label": "Explore the School", "href": "#about" },
+    "stats": [
+      { "label": "Grades Offered", "value": "ECD–10" },
+      { "label": "Enrolled Students", "value": "80+" },
+      { "label": "ERO Score", "value": "75.14" },
+      { "label": "Type", "value": "Community" }
+    ]
+  },
+  "about": {
+    "title": "About Our School",
+    "principalName": "Principal",
+    "principalTitle": "Head of School",
+    "principalImage": "/assets/images/principal.jpg",
+    "principalMessage": "Shree Sharada Mandir Secondary School is a public co-educational school serving the Tikaja community of Aandhikhola Rural Municipality in Syangja. From Early Childhood Development through Grade 10, we focus on disciplined learning, strong character, and preparing students for the Secondary Education Examination (SEE) and beyond. Our most recent SEE batch produced a 4.0 GPA topper — proof of what our students and teachers can achieve together.",
+    "mission": "To deliver quality, accessible education to every child in our community, blending Nepal's national curriculum with discipline, values, and continuous improvement.",
+    "vision": "To be a leading community school in Aandhikhola — known for academic excellence, character, and meaningful contribution to society.",
+    "values": [
+      { "title": "Discipline", "description": "Punctuality, respect, and responsibility in every classroom." },
+      { "title": "Excellence", "description": "Rigorous teaching aligned with the national curriculum and SEE." },
+      { "title": "Community", "description": "Strong partnerships with parents and Andhikhola Rural Municipality." },
+      { "title": "Equity", "description": "A public school open to every child of the local community." }
+    ],
+    "municipalityContext": {
+      "name": "Andhikhola Rural Municipality (आँधीखोला गाउँपालिका)",
+      "district": "Syangja",
+      "province": "Gandaki Province",
+      "wards": 6,
+      "area": "69.61 km²",
+      "population": "16,589 (2011 census)",
+      "coordinates": "28.100°N, 83.750°E"
+    }
+  },
+  "academics": {
+    "title": "Academic Programs",
+    "intro": "Our curriculum follows the Government of Nepal national curriculum framework, from Early Childhood Development through the Secondary Education Examination (SEE) at Grade 10.",
+    "programs": [
+      {
+        "name": "Early Childhood (ECD)",
+        "grades": "Pre-Primary",
+        "image": "/assets/images/primary.jpg",
+        "description": "A joyful, play-based introduction to learning — language, numbers, and social skills in a caring environment.",
+        "highlights": ["Play-based Learning", "Nepali & English Basics", "Social Skills", "Creative Activities"]
+      },
+      {
+        "name": "Basic Level",
+        "grades": "Grades 1 – 8",
+        "image": "/assets/images/middle.jpg",
+        "description": "Strong foundation in Nepali, English, Maths, Science, and Social Studies aligned with the national curriculum.",
+        "highlights": ["Nepali & English", "Mathematics", "Science & Environment", "Social Studies"]
+      },
+      {
+        "name": "Secondary Level",
+        "grades": "Grades 9 – 10 (SEE)",
+        "image": "/assets/images/high.jpg",
+        "description": "Focused preparation for the Secondary Education Examination (SEE) with optional subjects and project work.",
+        "highlights": ["SEE Preparation", "Compulsory Subjects", "Optional Subjects", "Practical Lab Work"]
+      }
+    ]
+  },
+  "faculty": {
+    "title": "Our Teachers",
+    "intro": "A dedicated team of community teachers committed to every student's growth. Full faculty profiles will be added soon.",
+    "members": [
+      {
+        "name": "Faculty Member",
+        "role": "Mathematics Teacher",
+        "image": "/assets/images/teacher1.jpg",
+        "bio": "Profile to be added."
+      },
+      {
+        "name": "Faculty Member",
+        "role": "Science Teacher",
+        "image": "/assets/images/teacher2.jpg",
+        "bio": "Profile to be added."
+      },
+      {
+        "name": "Faculty Member",
+        "role": "English Teacher",
+        "image": "/assets/images/teacher3.jpg",
+        "bio": "Profile to be added."
+      },
+      {
+        "name": "Faculty Member",
+        "role": "Nepali Teacher",
+        "image": "/assets/images/teacher4.jpg",
+        "bio": "Profile to be added."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Life at Sharada Mandir",
+    "intro": "Snapshots from classrooms, programs, and events at our school. (Local campus photos to be added.)",
+    "images": [
+      { "src": "/assets/images/gallery1.jpg", "alt": "Science class" },
+      { "src": "/assets/images/gallery2.jpg", "alt": "Library / reading" },
+      { "src": "/assets/images/gallery3.jpg", "alt": "Sports activities" },
+      { "src": "/assets/images/gallery4.jpg", "alt": "Art and craft" },
+      { "src": "/assets/images/gallery5.jpg", "alt": "Music and culture" },
+      { "src": "/assets/images/gallery6.jpg", "alt": "Annual function" }
+    ],
+    "videos": [
+      { "src": "/assets/videos/highlights.mp4", "poster": "/assets/images/gallery1.jpg", "title": "School Highlights" }
+    ]
+  },
+  "news": {
+    "title": "Achievements & News",
+    "intro": "Celebrating the milestones of our students, teachers, and community.",
+    "items": [
+      {
+        "date": "2026-05-21",
+        "title": "Manisha Dhakal secures 4.0 GPA in SEE 2082",
+        "image": "/assets/images/manisha-achievement.webp",
+        "imageFit": "contain",
+        "featured": true,
+        "summary": "हार्दिक बधाई तथा सम्मान — Manisha Dhakal of Shree Sharada Mandir Secondary School has secured a perfect 4.0 GPA in the SEE Examination 2082 BS. Her achievement reflects dedication, discipline, and continuous hard work — a moment of pride for the school, her family, and Andhikhola Rural Municipality. Honoured at the Andhikhola Rural Municipality Hall on 2083/02/04 BS."
+      },
+      {
+        "date": "2026-05-15",
+        "title": "School Annual Program",
+        "image": "/assets/images/news1.jpg",
+        "summary": "Students showcased projects and performances at the school's annual program."
+      },
+      {
+        "date": "2026-04-28",
+        "title": "Saraswati Puja Celebration",
+        "image": "/assets/images/news2.jpg",
+        "summary": "The school community came together to celebrate Saraswati Puja with cultural performances."
+      }
+    ]
+  },
+  "admissions": {
+    "title": "Admissions",
+    "intro": "We welcome students from the Tikaja and surrounding areas of Aandhikhola Rural Municipality into ECD through Grade 10.",
+    "steps": [
+      { "step": 1, "title": "Visit", "description": "Visit the school office in Tikaja, Aandhikhola-6 during working hours." },
+      { "step": 2, "title": "Enquire", "description": "Meet the head teacher to learn about available grades, fees (community school), and class schedule." },
+      { "step": 3, "title": "Documents", "description": "Submit birth certificate, parent ID, previous transfer/marksheet (if any), and passport-size photos." },
+      { "step": 4, "title": "Confirm", "description": "Complete the admission form and confirm the seat for the chosen grade." }
+    ],
+    "keyDates": [
+      { "label": "Academic Session Begins (Baishakh)", "date": "2026-04-14" },
+      { "label": "Admissions Open Throughout", "date": "2026-04-14" },
+      { "label": "SEE Examination (Grade 10)", "date": "2027-03-15" }
+    ],
+    "cta": { "label": "Contact School Office", "href": "#contact" }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "address": "Tikaja, Aandhikhola Rural Municipality – 6, Syangja, Gandaki Province, Nepal",
+    "phone": "+977 — (to be added)",
+    "email": "info@sharadamandir.edu.np",
+    "hours": "Sun – Fri, 10:00 AM – 4:00 PM (closed on Saturday)",
+    "facebook": "https://www.facebook.com/sri.sarada.mandira.mavi",
+    "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=83.65%2C28.05%2C83.85%2C28.18&layer=mapnik&marker=28.100,83.750",
+    "social": [
+      { "platform": "Facebook", "href": "https://www.facebook.com/sri.sarada.mandira.mavi" }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 Shree Sharada Mandir Secondary School, Tikaja, Aandhikhola-6, Syangja. All rights reserved.",
+    "quickLinks": [
+      { "label": "Andhikhola Rural Municipality", "href": "https://en.wikipedia.org/wiki/Aandhikhola_Rural_Municipality" },
+      { "label": "School Profile (edusanjal)", "href": "https://edusanjal.com/school/shree-sharada-mandir-secondary-school-aandhikhola/" },
+      { "label": "Facebook Page", "href": "https://www.facebook.com/sri.sarada.mandira.mavi" },
+      { "label": "Ministry of Education, Nepal", "href": "https://moest.gov.np/" }
+    ]
+  }
+}
